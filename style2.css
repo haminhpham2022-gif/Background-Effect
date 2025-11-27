@@ -1,0 +1,9 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-image: url('ocean.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
